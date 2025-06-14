@@ -77,9 +77,9 @@ or
 ---
 
 ## Requirements
-
 - Windows OS 
 - MQTT broker
+- iRacing
 
 ---
 
