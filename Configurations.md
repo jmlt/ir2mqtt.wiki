@@ -40,6 +40,8 @@ When you launch `iR2mqtt.exe` for the first time, the graphical interface opens 
 - Unlocks access to:
   - `on_pit_road` status
   - `active_flags` (e.g., yellow, blue)
+  - `starting_lights` (e.g., ready,set,go)
+  - `incidents` (incident count)
 
 > Only your **email address** is stored to associate donations with your key and donation total. No personal data or telemetry is stored or shared.
 
