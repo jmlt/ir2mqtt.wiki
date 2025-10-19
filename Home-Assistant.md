@@ -2,7 +2,7 @@
 
 # iR2mqtt Home Assistant Integration
 
-No more manual configuration — all sensors are now created automatically.
+No more manual configuration, all sensors are now created automatically.
 
 ---
 
