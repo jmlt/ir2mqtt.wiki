@@ -42,7 +42,7 @@ But it is **no longer required**.
 
 ## 💬 Support
 
-- Repo: [https://github.com/jmlt/ir2mqtt](https://github.com/jmlt/ir2mqtt)  
+- App: [https://github.com/jmlt/ir2mqtt](https://github.com/jmlt/ir2mqtt)  
 - Integration: [https://github.com/jmlt/ir2mqtt_integration](https://github.com/jmlt/ir2mqtt_integration)
 
 Join the project, report issues, and help improve iR2MQTT.
