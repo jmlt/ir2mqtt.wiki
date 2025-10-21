@@ -1,7 +1,5 @@
 # iR2mqtt
 
-![Logo](https://sys1823.pt/ir2mqtt/files/logo.png)
-
 **A lightweight bridge application connecting iRacing telemetry to MQTT for Home Assistant integration.**
 
 Built on open-source foundations using [`pyirsdk`](https://github.com/kutu/pyirsdk) for telemetry reading and [`paho-mqtt`](https://github.com/eclipse/paho.mqtt.python) for MQTT communication.
