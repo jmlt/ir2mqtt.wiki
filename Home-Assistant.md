@@ -1,7 +1,5 @@
 # iR2mqtt - Home Assistant
 
-![Logo](https://sys1823.pt/ir2mqtt/files/logo.png)
-
 No more manual configuration, all sensors are now created automatically!
 
 ---
