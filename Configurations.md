@@ -1,7 +1,5 @@
 # iR2mqtt Application
 
-![Logo](https://sys1823.pt/ir2mqtt/files/logo.png)
-
 Control and monitor all telemetry data in real-time from a single dashboard.
 
 ---
