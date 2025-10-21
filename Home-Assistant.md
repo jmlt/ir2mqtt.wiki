@@ -122,8 +122,6 @@ Support the ongoing development of iR2mqtt! Donation keys unlock additional feat
 
 ![Donation QR Code](https://sys1823.pt/ir2mqtt/files/QR.png)
 
-### Privacy Notice
-
 - Only your **email address** is stored to associate your donation key with the total donated amount
 - No other personal data or payment details are stored or handled by iR2mqtt
 - Donation keys are **optional** and support ongoing development
@@ -153,6 +151,16 @@ Join the project and help improve iR2mqtt!
 
 ---
 
+## Legal Notice
+
+- **iR2mqtt** is an independent project, **not affiliated, endorsed, or sponsored by iRacing, iRacing.com, or their affiliates.**
+- This project uses the open-source libraries [`pyirsdk`](https://github.com/kutu/pyirsdk) and [`paho-mqtt`](https://github.com/eclipse/paho.mqtt.python).
+- We do **not** claim any ownership of iRacing software, telemetry data, or trademarks. All rights belong to their respective owners.
+- Donations are processed securely via **PayPal**, and only the email provided during donation is stored to associate your donation key and track donations.
+- No telemetry or other personal data is collected or shared by iR2mqtt itself.
+- Use this software at your own risk. The author(s) disclaim all liability for any damage or loss arising from its use.
+
+---
 ## Useful Links
 
 ### Documentation & Examples
