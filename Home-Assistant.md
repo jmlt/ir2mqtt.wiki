@@ -20,11 +20,13 @@ If you already have a broker, skip to step 2.
 
 The window then shows the Status tab. The chip "MQTT connected" at the top right turns green when the broker accepts the login. "iRacing not running" changes to "iRacing connected" when the game runs.
 
-![Status tab](https://raw.githubusercontent.com/jmlt/ir2mqtt/main/assets/screenshots/status-dark.png)
+![Status tab with live data](https://raw.githubusercontent.com/jmlt/ir2mqtt/main/assets/screenshots/status-live.png)
 
 ## 3. The entities
 
 The app publishes the entities through MQTT discovery. In Home Assistant they appear in Settings, Devices & services, MQTT, as one device named **iRacing Telemetry** (manufacturer iR2mqtt, model iR2mqtt Data Feed). The entities show as unavailable until the game runs.
+
+![The iRacing Telemetry device in Home Assistant](https://raw.githubusercontent.com/jmlt/ir2mqtt/main/assets/screenshots/ha-device.png)
 
 You can change this later in the app, under Settings, Home Assistant.
 
